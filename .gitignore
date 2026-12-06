@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.local
+
+# Models & Large Files
+# models/weights/ # Uncomment if you want to keep weights out of git
+# yt.mp4
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+.claude/
+.temp_ag_kit/
+graphify-out/
+
+# Local camera data and credentials
+backend/*.db
+backend/*.db-*
+backend/*.log
+backend/yolov8n.pt
+models/**/*.pt
+models/**/*.onnx
+models/**/*.engine
+known_faces/
+uploaded_videos/
+docs/report/
